@@ -17,8 +17,8 @@
   var PLAETZE_FREI = 6;                                   // OFFEN(Emi): schon Plätze vergeben?
   var WECHSEL = Date.parse('2027-01-04T00:00:00+01:00');  // MEZ
 
-  var FRUEH = { preis: 50, link: '' };                    // OFFEN(Kenny): Stripe Payment Link Early Bird
-  var REGULAER = { preis: 60, link: '' };                 // OFFEN(Kenny): Stripe Payment Link regulär
+  var FRUEH = { preis: 50, link: 'https://buy.stripe.com/bJecN81rA5kb7OS4kF8Vi06' };  // Stripe Payment Link Early Bird
+  var REGULAER = { preis: 60, link: 'https://buy.stripe.com/aFa5kG5HQeUL9X05oJ8Vi07' };  // Stripe Payment Link regulär
 
   var WARTELISTE = 'mailto:emi.atmet@gmx.de?subject=Warteliste%20Circle%2024.01.';
 

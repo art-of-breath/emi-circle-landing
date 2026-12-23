@@ -462,7 +462,7 @@ a.badge:focus-visible{border-radius:14px}
   font-size:var(--step-3); line-height:1.4; color:var(--ink-faint);
 }
 .strich{
-  position:absolute; left:-6px; right:-10px; top:50%; width:calc(100% + 16px); height:16px;
+  position:absolute; left:-6px; right:-10px; top:calc(50% - .11em); width:calc(100% + 16px); height:16px;
   max-width:none; transform:translateY(-36%); color:var(--clay); overflow:visible;
 }
 .strich path{
